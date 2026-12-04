@@ -1,3 +1,4 @@
-print ("hello! what class do you have right now?")
-class = input("what class do you have right now?")
-print(f"Ah, {class}, I like that one!")
+print ("hello! My name is Bluey.") 
+print("I'll be listening to you today,")
+name = input("what is your name?")
+print(f"Ah! hello, {name}! I'm so happy to see you today.")
